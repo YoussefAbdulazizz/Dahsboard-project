@@ -18,3 +18,6 @@ A responsive dashboard user interface designed using HTML and CSS. The project i
 - index.html
 - style.css
 - user-200x300.webp
+
+## 📸 Screenshots
+![Project Screenshot](screenshot.png)
